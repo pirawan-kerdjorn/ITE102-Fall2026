@@ -27,12 +27,12 @@
 
 /* Yes button */
 #yesButton {
-    background-color: rgb(26, 203, 91);
+    background-color: rgb(38, 216, 157);
     color: white;
 }
 
 /* No button */
 #noButton {
-    background-color: red;
+    background-color: rgb(253, 136, 188);
     color: white;
 }
